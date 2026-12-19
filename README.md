@@ -1,7 +1,9 @@
-#releasenotes.md
-......
+# Testing
 
-19 December 2026
+A curated collection of miscellaneous DevOps scripts, notes, configs, troubleshooting snippets, and quick-reference guides.
 
-for any query, please contact to:
-singh.devops2107@gmail.com
+## Contents
+
+- **`Project1/`** – DevOps project files and configurations.
+- **`demo4.html`** – Sample HTML file for testing.
+- **`releasenotes.md`** – Tracks all repository updates, new additions, and changes over time.
