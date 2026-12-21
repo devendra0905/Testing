@@ -1,4 +1,4 @@
-# TestingRepo
+# TestingRepository
 
 # Release Notes
 -----
