@@ -1,6 +1,10 @@
 # Testing
 
 # Release Notes
+-----
+21 December 2026
+
+Added central workflow for gh-pages and central repo template.
 
 -----
 19 December 2026
